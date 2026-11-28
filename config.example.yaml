@@ -1,0 +1,20 @@
+capital: 200000
+chart_font: 宋体
+chart_theme: 经典红涨绿跌
+color_theme: 现代蓝涨橙跌
+data_dir: data_cache
+fees:
+  commission: 0.00025
+  min_commission: 5.0
+  slippage: 0.001
+  stamp_tax: 0.0005
+font_size: 标准
+history_days: 800
+log_font: 楷体
+min_amount_yi: 1.0
+strategies_enabled:
+- all
+top_n: 5
+tushare_token: "YOUR_TOKEN"
+ui_theme: 商务蓝
+weights: {}

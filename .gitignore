@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# 本地数据与缓存
+data_cache/
+data_cache_*/
+*.db
+*.log
+
+# 本地真实配置（含 Tushare token），绝不提交
+config.yaml
+config.local.yaml
+
+# 内部工作记录、排障脚本与草稿（含本机路径/历史 token）
+.workbuddy/
+.workbuddy-ai/
+outputs/
+plan.md
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
